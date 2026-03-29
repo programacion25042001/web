@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mi Servidor Web</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    color: #333;
+}
+
+header {
+    background: rgba(0,0,0,0.6);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5em;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    background: #222;
+}
+
+nav a {
+    color: white;
+    padding: 14px 20px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background: #00c6ff;
+}
+
+.container {
+    padding: 40px;
+    text-align: center;
+}
+
+.card {
+    background: white;
+    margin: 20px auto;
+    padding: 20px;
+    max-width: 600px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+button {
+    background: #4facfe;
+    border: none;
+    padding: 10px 20px;
+    color: white;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #00c6ff;
+}
+
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>🌐 Mi Servidor Web</h1>
+    <p>Implementado en Fedora con Apache</p>
+</header>
+
+<nav>
+    <a href="#">Inicio</a>
+    <a href="#">Sobre mí</a>
+    <a href="#">Proyectos</a>
+    <a href="#">Contacto</a>
+</nav>
+
+<div class="container">
+
+```
+<div class="card">
+    <h2>👨‍💻 Sobre mí</h2>
+    <p>Hola, soy estudiante de redes y servidores. Esta es mi página web desplegada en Apache.</p>
+</div>
+
+<div class="card">
+    <h2>🚀 Proyecto</h2>
+    <p>Este sitio fue creado como parte de una práctica de servidores web en Fedora 43.</p>
+    <button onclick="alert('¡Gracias por visitar!')">Haz clic</button>
+</div>
+```
+
+</div>
+
+<footer>
+    <p>© 2026 - Mi Servidor Web</p>
+</footer>
+
+</body>
+</html>
